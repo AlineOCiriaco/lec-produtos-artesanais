@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Conheça a LEC Produtos Artesanais: velas aromáticas e produtos artesanais feitos com carinho para transformar ambientes e momentos especiais.">
+    <title>LEC Produtos Artesanais</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        /* O Google Analytics só é carregado depois do aceite (js/consentimento.js). Até lá, gtag não faz nada. */
+        window.gtag = function () { };
+    </script>
+</head>
+
+
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="img/logotipo.jpeg" alt="Logotipo da LEC Produtos Artesanais">
+            </div>
+
+            <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+
+            <ul class="menu">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#personalizados">Personalizados</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#eventos">Eventos</a></li>
+                <li><a href="#entrega">Entrega</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-conteudo">
+
+            <h1> Aromas que transformam ambientes</h1>
+            <p>Descubra velas aromáticas e produtos artesanais pensados para despertar sensações e transformar momentos.
+            </p>
+            <div class="hero-botoes">
+                <a href="#produtos" class="btn-produtos">Ver Produtos</a>
+                <a href="https://wa.me/5511972274081" class="btn-whats" target="_blank" rel="noopener noreferrer"> Fale
+                    Conosco</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre">
+        <div class="sobre-conteudo">
+            <div class="sobre-imagem">
+                <img src="img/sobre.jpeg" alt="Imagem representando a LEC Produtos Artesanais">
+                <!--foto aqui -->
+            </div>
+
+            <div class="sobre-texto">
+                <h2>Nossa História</h2>
+                <h3>De um desejo pessoal para uma paixão pelo artesanal</h3>
+                <p>A LEC Produtos Artesanais nasceu em 2024, a partir de uma vontade simples: ter uma vela estilo
+                    oratório, feita com pedras naturais e resina. Ao encontrar uma peça pela internet, o valor era mais
+                    alto do que o esperado. Foi então que surgiu a ideia de tentar fazer a própria vela.
+                    O que começou como uma experiência se transformou em algo muito maior. Depois de mostrar a primeira
+                    peça para algumas pessoas, vieram as primeiras encomendas — e, com elas, a vontade de aprender cada
+                    vez mais.</p>
+
+                <p>A partir daí, vieram estudos, cursos e muito aperfeiçoamento. Novas técnicas foram descobertas e a
+                    LEC começou a ampliar sua produção, criando peças em gesso, concreto e resina, além de cosméticos
+                    artesanais.</p>
+
+                <p>LEC Produtos Artesanais — criatividade, cuidado e carinho em cada criação.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="produtos">
+        <h2>Nossos produtos</h2>
+        <p>Descubra nossa linha de velas aromáticas e produtos artesanais, cuidadosamente elaborados para transformar
+            seus ambientes em espaços únicos e acolhedores.</p>
+
+        <!-- CATEGORIA: VELAS DE ORATÓRIO -->
+        <details class="categoria">
+            <summary><h3>Velas de oratório</h3></summary>
+            <div class="produtos-grade" data-categoria="velas-oratorio"></div> <!-- os cards vêm do js/produtos.js -->
+        </details>
+
+        <!-- CATEGORIA: KIT LAVABO -->
+        <details class="categoria">
+            <summary><h3>Kit Lavabo</h3></summary>
+            <div class="produtos-grade" data-categoria="kit-lavabo"></div> <!-- os cards vêm do js/produtos.js -->
+        </details>
+
+        <!-- CATEGORIA: INCENSÁRIOS -->
+        <details class="categoria">
+            <summary><h3>Incensários</h3></summary>
+            <div class="produtos-grade" data-categoria="incensarios"></div> <!-- os cards vêm do js/produtos.js -->
+        </details>
+
+        <!-- CATEGORIA: AROMATIZANTES -->
+        <details class="categoria">
+            <summary><h3>Aromatizantes</h3></summary>
+            <div class="produtos-grade" data-categoria="aromatizantes"></div> <!-- os cards vêm do js/produtos.js -->
+        </details>
+
+        <!-- CATEGORIA: VELAS AROMÁTICAS -->
+        <details class="categoria">
+            <summary><h3>Velas aromáticas</h3></summary>
+            <div class="produtos-grade" data-categoria="velas-aromaticas"></div> <!-- os cards vêm do js/produtos.js -->
+        </details>
+
+        <!-- CATEGORIA: VELAS DECORATIVAS -->
+        <details class="categoria">
+            <summary><h3>Velas decorativas</h3></summary>
+            <div class="produtos-grade" data-categoria="velas-decorativas"></div> <!-- os cards vêm do js/produtos.js -->
+        </details>
+
+        <!-- CATEGORIA: DECORAÇÃO EM GESSO E RESINA -->
+        <details class="categoria">
+            <summary><h3>Decoração em gesso e resina</h3></summary>
+            <div class="produtos-grade" data-categoria="decoracao"></div> <!-- os cards vêm do js/produtos.js -->
+        </details>
+
+        <!-- CATEGORIA: LEMBRANCINHAS PARA EVENTOS -->
+        <details class="categoria">
+            <summary><h3>Lembrancinhas para eventos</h3></summary>
+            <div class="produtos-grade" data-categoria="lembrancinhas"></div> <!-- os cards vêm do js/produtos.js -->
+        </details>
+
+        <!-- CATEGORIA: COSMÉTICOS E KITS DE PRESENTE -->
+        <details class="categoria">
+            <summary><h3>Cosméticos e kits de presente</h3></summary>
+            <div class="produtos-grade" data-categoria="cosmeticos"></div> <!-- os cards vêm do js/produtos.js -->
+        </details>
+
+    </section>
+
+    <section id="personalizados">
+        <div class="secao-centro">
+            <h2>Feito para você</h2>
+            <p class="secao-intro">Cada peça é única, pensada com muito carinho e cuidado, desde a encomenda até a
+                entrega. Conte para a gente o gosto de quem vai receber o presente e criamos algo exclusivo.</p>
+        </div>
+
+        <div class="passos">
+            <div class="passo">
+                <span class="passo-numero">1</span>
+                <h4>Conte sobre a pessoa</h4>
+                <p>Fale sobre o gosto, o estilo e a ocasião de quem vai receber.</p>
+            </div>
+            <div class="passo">
+                <span class="passo-numero">2</span>
+                <h4>Receba uma sugestão</h4>
+                <p>Sugerimos uma peça exclusiva, pensada para essa pessoa.</p>
+            </div>
+            <div class="passo">
+                <span class="passo-numero">3</span>
+                <h4>Combine os detalhes</h4>
+                <p>Alinhamos valor e prazo pelo WhatsApp, sem compromisso.</p>
+            </div>
+        </div>
+
+        <div class="secao-centro">
+            <a href="https://wa.me/5511972274081?text=Ol%C3%A1!%20Quero%20um%20produto%20personalizado."
+                class="btn btn-whats" target="_blank" rel="noopener noreferrer">Quero um produto personalizado</a>
+        </div>
+    </section>
+
+    <section id="depoimentos">
+
+    </section>
+
+    <section id="eventos">
+
+    </section>
+
+    <section id="entrega">
+        <div class="secao-centro">
+            <h2>Entrega</h2>
+            <p class="secao-intro">Levamos o nosso carinho até você, em qualquer lugar do Brasil.</p>
+        </div>
+
+        <div class="info-grade">
+            <div class="info-card">
+                <h4>Todo o Brasil</h4>
+                <p>Enviamos para todas as regiões do país.</p>
+            </div>
+            <div class="info-card">
+                <h4>Feito sob encomenda</h4>
+                <p>Quase tudo é produzido depois do seu pedido. O prazo varia de acordo com o produto.</p>
+            </div>
+            <div class="info-card">
+                <h4>Pedido mínimo</h4>
+                <p>Depende do produto. Fale com a gente e confirmamos para o que você procura.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="secao-centro">
+            <h2>Fale com a gente</h2>
+            <p class="secao-intro">Tire dúvidas, peça um orçamento ou encomende. Será um prazer atender você.</p>
+        </div>
+
+        <div class="contato-lista">
+            <a href="https://wa.me/5511972274081" class="btn btn-whats" target="_blank"
+                rel="noopener noreferrer">WhatsApp (11) 97227-4081</a>
+            <a href="https://www.instagram.com/lecprodutosartesanais/" class="btn" target="_blank"
+                rel="noopener noreferrer">Instagram @lecprodutosartesanais</a>
+            <a href="mailto:elainealq@hotmail.com" class="btn btn-contorno">elainealq@hotmail.com</a>
+        </div>
+        <p class="contato-local">Ribeirão Pires, SP · Entregamos em todo o Brasil</p>
+    </section>
+
+
+    <footer>
+        <p>LEC Produtos Artesanais · Criatividade, cuidado e carinho em cada criação.</p>
+        <p><a href="privacidade.html">Política de Privacidade</a> ·
+            <button type="button" class="link-button" data-cookies-preferencias>Preferências de cookies</button></p>
+    </footer>
+
+
+    <script src="js/produtos.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/consentimento.js" defer></script>
+    <script src="js/analytics-eventos.js" defer></script>
+</body>
+
+</html>
