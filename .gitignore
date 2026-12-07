@@ -2,3 +2,7 @@ img-originais/
 renomeados.txt
 CLAUDE.md
 *.pdf
+.env
+.env.*
+.vercel
+node_modules/
