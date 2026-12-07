@@ -8,7 +8,7 @@
     'use strict';
 
     // TROQUE pelo ID de medição do GA4 da LEC (Admin > Fluxos de dados > ID de medição, começa com G-)
-    var GA_ID = 'G-XXXXXXXXXX';
+    var GA_ID = 'G-8R3JXS4FLF';
     var CHAVE = 'lec_cookies_v1';
     var VALIDADE = 365 * 24 * 60 * 60 * 1000;
     var carregado = false;
