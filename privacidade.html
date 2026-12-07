@@ -31,13 +31,13 @@
 
     <main class="legal">
         <h1>Política de Privacidade e de Cookies</h1>
-        <p class="atualizado">Atualizada em 5 de dezembro de 2026.</p>
+        <p class="atualizado">Atualizada em 6 de dezembro de 2026.</p>
 
         <div class="resumo">
-            <p><strong>Resumo.</strong> Este site mostra os produtos da LEC e leva você até a gente por WhatsApp,
-                Instagram, e-mail ou link de pagamento. Ele não tem cadastro, login nem formulário. Se você aceitar,
-                usamos o Google Analytics para contar visitas e cliques de forma estatística. Se recusar, nada disso é
-                ativado.</p>
+            <p><strong>Resumo.</strong> Este site mostra os produtos da LEC, tem um carrinho de compras e leva você
+                ao pagamento no Mercado Pago. Para fazer um pedido, pedimos seus dados de contato e de entrega, usados só
+                para vender e entregar. Não há cadastro nem login. Se você aceitar, usamos o Google Analytics para contar
+                visitas e cliques de forma estatística. Se recusar, o Analytics não é ativado.</p>
         </div>
 
         <h2>1. Quem é responsável pelos dados</h2>
@@ -51,9 +51,11 @@
         <h2>2. O que este site faz e o que ele não faz</h2>
         <ul>
             <li>É um site de apresentação e vendas: mostra produtos, preços, formas de entrega e contato.</li>
-            <li>Não tem formulário, área de login nem carrinho. Os pedidos são combinados pelo WhatsApp ou pagos por
-                link de pagamento.</li>
-            <li>Não pede nome, CPF, endereço nem qualquer outra informação pessoal dentro do site.</li>
+            <li>Tem carrinho de compras. Os produtos de preço fixo são pagos no Mercado Pago, e os demais são
+                combinados pelo WhatsApp.</li>
+            <li>Só pede dados pessoais na hora de finalizar um pedido (nome, e-mail, WhatsApp e endereço de entrega).
+                Não pede CPF nem dados de cartão.</li>
+            <li>Não tem área de login nem cadastro.</li>
             <li>Não vendemos dados e não os usamos para publicidade.</li>
         </ul>
 
@@ -77,7 +79,13 @@
             você sai do site e fala diretamente com a LEC. Os dados que você enviar nessa conversa (como nome, endereço
             de entrega e detalhes do pedido) são usados para responder, produzir e entregar sua encomenda. O WhatsApp
             e o Instagram são serviços da Meta e têm políticas próprias.</p>
-        <p><strong>d) Pagamento.</strong> Quando um produto tiver link de pagamento, ao clicar em "Comprar" você será
+        <p><strong>d) Pedido feito pelo carrinho.</strong> Para finalizar uma compra, você informa nome, e-mail,
+            WhatsApp com DDD, endereço de entrega (CEP, rua, número, complemento, bairro, cidade e estado) e,
+            se quiser, uma observação. Esses dados são enviados ao nosso servidor (hospedado na Vercel), repassados
+            ao Mercado Pago para criar o pagamento e usados para enviar à LEC um e-mail com o resumo do pedido, para
+            que ela produza e entregue o que você comprou. O conteúdo do carrinho fica guardado só no seu navegador
+            até você finalizar a compra.</p>
+        <p><strong>e) Pagamento.</strong> Quando um produto tiver link de pagamento, ao clicar em "Comprar" você será
             levado à página do Mercado Pago, que recebe e trata os dados de pagamento conforme a política própria dela.
             A LEC não recebe nem guarda número de cartão.</p>
 
@@ -106,6 +114,13 @@
                         <td>até 2 anos</td>
                     </tr>
                     <tr>
+                        <td>lec_carrinho_v1 e lec_ultimo_pedido</td>
+                        <td>Este site (armazenamento local)</td>
+                        <td>Guardar os itens do seu carrinho e o código do último pedido. Não são cookies de rastreamento
+                            e são necessários para a compra funcionar.</td>
+                        <td>até você finalizar a compra ou limpar os dados do navegador</td>
+                    </tr>
+                    <tr>
                         <td>lec_cookies_v1</td>
                         <td>Este site (armazenamento local)</td>
                         <td>Lembrar a sua escolha sobre cookies. Não é um cookie de rastreamento.</td>
@@ -120,7 +135,7 @@
         <ul>
             <li><strong>Entender como o site é usado e melhorá-lo.</strong> Base legal: seu consentimento (LGPD, art. 7º,
                 inciso I). Você pode recusar ou retirar o consentimento quando quiser.</li>
-            <li><strong>Responder ao seu contato, receber o pedido e entregar.</strong> Base legal: execução de contrato
+            <li><strong>Receber o pedido, cobrar, produzir e entregar.</strong> Base legal: execução de contrato
                 ou de procedimentos preliminares a pedido seu (LGPD, art. 7º, inciso V).</li>
             <li><strong>Manter o site funcionando com segurança.</strong> Base legal: legítimo interesse (LGPD, art. 7º,
                 inciso IX), com o mínimo de dados necessário.</li>
@@ -129,9 +144,11 @@
         <h2>6. Com quem os dados são compartilhados</h2>
         <ul>
             <li><strong>Google</strong> (Google Analytics), apenas se você aceitar os cookies.</li>
-            <li><strong>Vercel</strong>, provedor de hospedagem do site.</li>
+            <li><strong>Vercel</strong>, provedor de hospedagem do site e das funções que criam o pagamento.</li>
+            <li><strong>Resend</strong>, serviço que envia à LEC o e-mail com o resumo do pedido, que contém seus
+                dados de contato e de entrega.</li>
             <li><strong>Meta</strong> (WhatsApp e Instagram), quando você escolhe usar esses canais.</li>
-            <li><strong>Mercado Pago</strong>, quando você paga por um link de pagamento.</li>
+            <li><strong>Mercado Pago</strong>, que processa o pagamento e recebe os dados do pedido.</li>
             <li><strong>Transportadoras ou Correios</strong>, apenas com os dados necessários para entregar seu pedido.
             </li>
         </ul>
