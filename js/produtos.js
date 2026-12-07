@@ -689,3 +689,12 @@ const produtos = [
         link: ""   // FALTA o preço
     }
 ];
+
+// Identificador estável de cada produto (o carrinho e o servidor usam esse id). Vem do nome, sem acento.
+produtos.forEach(function (p) {
+    p.id = p.nome.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+});
+
+// Permite que o servidor (api/) use esta mesma lista de preços. O navegador ignora esta linha.
+if (typeof module !== "undefined") { module.exports = produtos; }

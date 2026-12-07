@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Carrinho | LEC Produtos Artesanais</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        /* O Google Analytics só é carregado depois do aceite (js/consentimento.js). Até lá, gtag não faz nada. */
+        window.gtag = function () { };
+    </script>
+</head>
+
+<body>
+    <header>
+        <div class="cabecalho-simples">
+            <a href="index.html" class="logo" aria-label="LEC Produtos Artesanais, voltar ao início">
+                <img src="img/logotipo.jpeg" alt="Logotipo da LEC Produtos Artesanais">
+            </a>
+            <a href="index.html#produtos">← Continuar comprando</a>
+        </div>
+    </header>
+
+    <main class="pagina-loja" id="carrinho-pagina">
+        <h1>Seu carrinho</h1>
+
+        <div id="carrinho-vazio" hidden>
+            <p>Seu carrinho está vazio por enquanto.</p>
+            <p><a href="index.html#produtos" class="btn">Ver produtos</a></p>
+        </div>
+
+        <div id="carrinho-conteudo" hidden>
+            <ul id="carrinho-itens" class="carrinho-itens"></ul>
+            <div id="carrinho-resumo" class="carrinho-resumo"></div>
+
+            <p class="aviso-encomenda">Quase tudo é feito sob encomenda, então o prazo varia de acordo com o produto.
+                Depois do pagamento, a LEC confirma o prazo com você pelo WhatsApp.</p>
+
+            <form id="form-pedido" novalidate>
+                <h2>Dados para entrega</h2>
+
+                <label for="nome">Nome completo</label>
+                <input id="nome" name="nome" type="text" autocomplete="name" required minlength="3" maxlength="80">
+
+                <div class="form-linha">
+                    <div>
+                        <label for="email">E-mail</label>
+                        <input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
+                    </div>
+                    <div>
+                        <label for="whatsapp">WhatsApp com DDD</label>
+                        <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel-national" inputmode="numeric"
+                            placeholder="11 91234-5678" required pattern="[0-9 ()\-]{10,16}">
+                    </div>
+                </div>
+
+                <div class="form-linha">
+                    <div>
+                        <label for="cep">CEP</label>
+                        <input id="cep" name="cep" type="text" autocomplete="postal-code" inputmode="numeric"
+                            placeholder="00000-000" required pattern="[0-9\-]{8,9}">
+                    </div>
+                    <div>
+                        <label for="uf">Estado (sigla)</label>
+                        <input id="uf" name="uf" type="text" autocomplete="address-level1" placeholder="SP" required
+                            minlength="2" maxlength="2">
+                    </div>
+                </div>
+
+                <label for="endereco">Rua e número</label>
+                <input id="endereco" name="endereco" type="text" autocomplete="address-line1" required maxlength="120">
+
+                <div class="form-linha">
+                    <div>
+                        <label for="complemento">Complemento (opcional)</label>
+                        <input id="complemento" name="complemento" type="text" autocomplete="address-line2"
+                            maxlength="60">
+                    </div>
+                    <div>
+                        <label for="bairro">Bairro</label>
+                        <input id="bairro" name="bairro" type="text" required maxlength="60">
+                    </div>
+                </div>
+
+                <label for="cidade">Cidade</label>
+                <input id="cidade" name="cidade" type="text" autocomplete="address-level2" required maxlength="60">
+
+                <label for="observacoes">Observações (opcional)</label>
+                <textarea id="observacoes" name="observacoes" rows="3" maxlength="500"
+                    placeholder="Ex.: cor preferida, data do evento, recado para o presente"></textarea>
+
+                <label class="form-aceite">
+                    <input type="checkbox" name="termos" required>
+                    <span>Li e aceito os <a href="termos.html" target="_blank" rel="noopener noreferrer">termos de
+                            compra</a> e a <a href="privacidade.html" target="_blank"
+                            rel="noopener noreferrer">política de privacidade</a>.</span>
+                </label>
+
+                <p id="form-erro" class="form-erro" role="alert" hidden></p>
+
+                <button type="submit" id="btn-pagar" class="btn btn-whats">Ir para o pagamento</button>
+                <p class="form-nota">O pagamento é feito no ambiente seguro do Mercado Pago (Pix, cartão e outras
+                    formas). A LEC não recebe nem guarda dados do seu cartão.</p>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>LEC Produtos Artesanais ·
+            <a href="privacidade.html">Política de Privacidade</a> ·
+            <a href="termos.html">Termos de compra</a> ·
+            <button type="button" class="link-button" data-cookies-preferencias>Preferências de cookies</button>
+        </p>
+    </footer>
+
+    <script src="js/produtos.js"></script>
+    <script src="js/loja-config.js"></script>
+    <script src="js/carrinho.js"></script>
+    <script src="js/consentimento.js" defer></script>
+    <script src="js/analytics-eventos.js" defer></script>
+</body>
+
+</html>

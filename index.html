@@ -39,6 +39,7 @@
                 <li><a href="#eventos">Eventos</a></li>
                 <li><a href="#entrega">Entrega</a></li>
                 <li><a href="#contato">Contato</a></li>
+                <li data-so-pagamento><a href="carrinho.html">Carrinho (<span data-carrinho-contador>0</span>)</a></li>
             </ul>
         </nav>
     </header>
@@ -60,7 +61,8 @@
     <section id="sobre">
         <div class="sobre-conteudo">
             <div class="sobre-imagem">
-                <img src="img/sobre.jpeg" alt="Imagem representando a LEC Produtos Artesanais">
+                <img src="img/sobre.jpeg" alt="Imagem representando a LEC Produtos Artesanais"
+                    onerror="this.closest('.sobre-imagem').style.display='none'">
                 <!--foto aqui -->
             </div>
 
@@ -226,11 +228,18 @@
     <footer>
         <p>LEC Produtos Artesanais · Criatividade, cuidado e carinho em cada criação.</p>
         <p><a href="privacidade.html">Política de Privacidade</a> ·
+            <a href="termos.html" data-so-pagamento>Termos de compra</a><span data-so-pagamento> ·</span>
             <button type="button" class="link-button" data-cookies-preferencias>Preferências de cookies</button></p>
     </footer>
 
 
+    <a href="carrinho.html" class="carrinho-flutuante" data-so-pagamento aria-label="Ver carrinho de compras">
+        <span aria-hidden="true">🛒</span> <span data-carrinho-contador>0</span>
+    </a>
+
     <script src="js/produtos.js"></script>
+    <script src="js/loja-config.js"></script>
+    <script src="js/carrinho.js"></script>
     <script src="js/script.js"></script>
     <script src="js/consentimento.js" defer></script>
     <script src="js/analytics-eventos.js" defer></script>

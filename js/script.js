@@ -3,9 +3,18 @@ function criarCard(produto) {
     const preco = temPreco
         ? "R$ " + produto.preco.toFixed(2).replace(".", ",")
         : (produto.precoTexto || "Sob consulta");
-    const textoBotao = temPreco ? "Comprar" : "Pedir orçamento";
     const mensagem = encodeURIComponent("Olá! Tenho interesse em: " + produto.nome);
-    const linkBotao = produto.link || `https://wa.me/5511972274081?text=${mensagem}`;
+    const linkWhats = `https://wa.me/5511972274081?text=${mensagem}`;
+    // Produto com preço fixo vai para o carrinho. Os demais pedem orçamento no WhatsApp.
+    // Se um dia o produto tiver um "link" próprio (ex.: link de pagamento), o botão abre esse link.
+    let botao;
+    if (produto.link) {
+        botao = `<a href="${produto.link}" class="btn" target="_blank" rel="noopener noreferrer">${temPreco ? "Comprar" : "Pedir orçamento"}</a>`;
+    } else if (temPreco && LOJA.pagamentoAtivo) {
+        botao = `<button type="button" class="btn" data-add-carrinho="${produto.id}">Adicionar ao carrinho</button>`;
+    } else {
+        botao = `<a href="${linkWhats}" class="btn" target="_blank" rel="noopener noreferrer">${temPreco ? "Comprar pelo WhatsApp" : "Pedir orçamento"}</a>`;
+    }
     const fotos = produto.fotos
         .map((foto, i) => `<img src="${foto}" alt="${produto.nome}, foto ${i + 1}" loading="lazy">`)
         .join("");
@@ -22,8 +31,7 @@ function criarCard(produto) {
         <h4>${produto.nome}</h4>
         <p>${produto.descricao}</p>
         <p class="preco">${preco}</p>
-        <a href="${linkBotao}"
-            class="btn" target="_blank" rel="noopener noreferrer">${textoBotao}</a>
+        ${botao}
     </article>
     `;
 }

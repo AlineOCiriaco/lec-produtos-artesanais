@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Seu pedido | LEC Produtos Artesanais</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        /* O Google Analytics só é carregado depois do aceite (js/consentimento.js). Até lá, gtag não faz nada. */
+        window.gtag = function () { };
+    </script>
+</head>
+
+<body>
+    <header>
+        <div class="cabecalho-simples">
+            <a href="index.html" class="logo" aria-label="LEC Produtos Artesanais, voltar ao início">
+                <img src="img/logotipo.jpeg" alt="Logotipo da LEC Produtos Artesanais">
+            </a>
+            <a href="index.html">← Voltar ao site</a>
+        </div>
+    </header>
+
+    <main class="pagina-loja">
+        <h1 id="pedido-titulo">Seu pedido</h1>
+        <div id="pedido-mensagem"></div>
+        <p id="pedido-codigo" class="atualizado" hidden></p>
+        <p><a href="index.html#produtos" class="btn">Voltar aos produtos</a></p>
+    </main>
+
+    <footer>
+        <p>LEC Produtos Artesanais ·
+            <a href="privacidade.html">Política de Privacidade</a> ·
+            <a href="termos.html">Termos de compra</a> ·
+            <button type="button" class="link-button" data-cookies-preferencias>Preferências de cookies</button>
+        </p>
+    </footer>
+
+    <script src="js/pedido.js"></script>
+    <script src="js/consentimento.js" defer></script>
+</body>
+
+</html>
